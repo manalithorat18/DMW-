@@ -127,7 +127,7 @@ Attendance-Dashboard/
 1. Clone this repository.
 
 ```bash
-git clone https://github.com/yourusername/Attendance-Dashboard.git
+https://github.com/manalithorat18/DMW-AttendanceDashboard
 ```
 
 2. Open `Attendance_Dashboard.pbix` in Power BI Desktop.
