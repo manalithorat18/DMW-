@@ -138,16 +138,6 @@ git clone https://github.com/yourusername/Attendance-Dashboard.git
 
 ---
 
-## Dashboard Preview
-
-> Add screenshots of your dashboard in the `Screenshots` folder and display them here.
-
-```markdown
-![Dashboard Overview](Screenshots/Dashboard_Overview.png)
-```
-
----
-
 ## Future Enhancements
 
 - Predictive Attendance Analytics
