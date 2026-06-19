@@ -1,4 +1,4 @@
-# Attendance Dashboard - Power BI
+# Student Attendance Dashboard - Power BI
 
 ## Overview
 
